@@ -2,3 +2,29 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  /* Цвета и фон (Тёмная тема) */
+  --bg-image: url('../images/cover-image-dark.png');
+  --bg-color: #000028;
+  --accent-color: #FF0070; /* плашки и тень */
+  --decorated-color: #FF0070; /* декоративные уголки */
+  --title-color: #DB00FF; /*для заголовков в шапке и в подвале */
+  --subtitle-color: #000028; /*для текста с декоративными плашками */
+  --section-title-color: #FF0070; /* для заголовков второго уровня */
+  --text-color: #F1B2CE; /* для обычного текста в секциях */
+  --border-hover-color: rgb(255 0 112 / 0.4);
+
+  /* Шрифты */
+  --main-font: 'IBM Plex Mono', monospace;
+
+  /* Размеры текста */
+  --main-font-size: 18px;
+  --title-font-size-mobile: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --title-font-size-desktop: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+
+  /* Отступы */
+  --page-padding: 10px;
+  --section-gap: 50px;
+  --content-padding-vertical: 40px;
+}
